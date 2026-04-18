@@ -1,6 +1,6 @@
 # Integrantes del equipo ByteBuildersCba
 
-| Apellido y Nombre | Usuario de GitHub |
+| **APELLIDO Y NOMBRE** | **USUARIO DE GITHUB** |
 | :--- | :--- |
 | **PEREZ, Facundo Pedro** | [@FacuPerez22](https://github.com/FacuPerez22) |
 | **ARANDA, Matias Jose Guillermo** | [@matiaranda099](https://github.com/matiaranda099) |
