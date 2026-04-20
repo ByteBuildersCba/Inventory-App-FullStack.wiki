@@ -10,4 +10,3 @@ Nuestro objetivo es mantener este espacio actualizado durante todo el ciclo lect
 Agradecemos su tiempo y seguimiento.
 
 Saludos cordiales.  
-pense
