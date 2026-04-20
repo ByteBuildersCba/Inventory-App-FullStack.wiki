@@ -1,26 +1,13 @@
-# Novedades de Equipo
+# Bienvenidos a la Wiki del Proyecto
 
-## Integrantes
+Estimados profesores:
 
-| Usuario GitHub | Apellido y Nombre |
-|---------------|------------------|
-| EugeB2025 | Barrios, María Eugenia |
-| Ayalaje1 | Ayala, Jeremías Exequiel |
-| matiaranda099 | Aranda, Matías José Guillermo |
-| FacuPerez22 | Perez, Facundo Pedro |
-| Systemsn | Flores, Luis David |
+Les damos la bienvenida al espacio de documentación oficial de nuestro proyecto.  
+En esta Wiki podrán encontrar la información vinculada al trabajo del equipo, avances realizados, novedades, organización interna y documentación correspondiente al ABP.
 
----
+Nuestro objetivo es mantener este espacio actualizado durante todo el ciclo lectivo, reflejando el progreso del proyecto y el compromiso del grupo de trabajo.
 
-## Novedades
+Agradecemos su tiempo y seguimiento.
 
-### Abril 2026
-- Equipo conformado correctamente.
-- Se creó la organización en GitHub.
-- Se asignaron roles iniciales.
-
-# ABP
-
-## Documento del Proyecto (editable)
-
-https://docs.google.com/document/d/1SZSJ9HJBmtZMqavFuZl2RKxOE7YzGZSOj7AFGx--0iE/edit?tab=t.0
+Saludos cordiales.  
+pense
