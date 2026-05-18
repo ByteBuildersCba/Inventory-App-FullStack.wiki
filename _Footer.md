@@ -12,6 +12,8 @@ Agradecemos su tiempo y seguimiento.
 Saludos cordiales.  
 
 
+---------------------------------------------------------------------------------------------------
+
 Evidencia 2:
 
 Nos dividimos secciones a realizar, comenzando por hacer cada uno un diagrama de actividades para orientarnos a escribir el código de la sección que nos tocaba. Realizamos reuniones en linea y hablamos por chat casi a diario para resolver dudas y consultas que surgían. Se realizaron las documentaciones en equipo, trabajando conjuntamente.
