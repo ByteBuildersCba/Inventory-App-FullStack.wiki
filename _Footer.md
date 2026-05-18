@@ -10,3 +10,11 @@ Nuestro objetivo es mantener este espacio actualizado durante todo el ciclo lect
 Agradecemos su tiempo y seguimiento.
 
 Saludos cordiales.  
+
+
+Evidencia 2:
+
+Nos dividimos secciones a realizar, comenzando por hacer cada uno un diagrama de actividades para orientarnos a escribir el código de la sección que nos tocaba. Realizamos reuniones en linea y hablamos por chat casi a diario para resolver dudas y consultas que surgían. Se realizaron las documentaciones en equipo, trabajando conjuntamente.
+
+![alt](url)
+<img width="1024" height="559" alt="WhatsApp Image 2026-05-17 at 22 04 28" src="https://github.com/user-attachments/assets/af4a8ffc-f9d0-4385-b243-48e96d3920d9" />
