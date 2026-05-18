@@ -6,13 +6,13 @@ En esta sección se encuentra el acceso al documento principal donde se detalla 
 * **`developer` (Integración):** Es la rama central común. Todos los integrantes fusionamos nuestros avances directamente aquí.
 * **Ramas individuales:** Cada miembro trabajó de forma aislada en su propia rama de trabajo antes de subir las cosas a integración:
   * `rama-matias`
-  * `jeremias`
+  * `rama/jeremias`
   * `Euge`
-  * `david`
+  * `David2`
   * `rama_facu`
 
 ### Documento de Sistema de Branching
-Para revisar el detalle técnico de la estructura de las ramas, las asignaciones de cada integrante y el proceso de integración final en producción, podés acceder mediante el siguiente enlace editable:
+Para revisar el detalle técnico de la estructura de las ramas, las asignaciones de cada integrante y el proceso de integración final en producción, podés acceder mediante el enlace editable.
 
 
 
