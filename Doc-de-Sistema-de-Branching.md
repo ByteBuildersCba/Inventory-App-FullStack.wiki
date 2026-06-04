@@ -8,7 +8,7 @@ En esta sección se encuentra el acceso al documento principal donde se detalla 
   * `rama-matias`
   * `rama/jeremias`
   * `Euge`
-  * `David2`
+  * `David`
   * `rama_facu`
 
 ### Documento de Sistema de Branching
