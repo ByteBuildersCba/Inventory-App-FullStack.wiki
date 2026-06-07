@@ -1,17 +1,3 @@
-Bienvenidos a la Wiki del Proyecto
-Estimados profesores:
+Documento con **Flujo completo de Casos de Uso e Historias de Usuario** - Trabajo correspondiena la Evidencia de Aprendizaje N°3
 
-Les damos la bienvenida al espacio de documentación oficial de nuestro proyecto.
-En esta Wiki podrán encontrar la información vinculada al trabajo del equipo, avances realizados, novedades, organización interna y documentación correspondiente al ABP.
-
-Nuestro objetivo es mantener este espacio actualizado durante todo el ciclo lectivo, reflejando el progreso del proyecto y el compromiso del grupo de trabajo.
-
-Agradecemos su tiempo y seguimiento.
-
-Saludos cordiales.
-
-Evidencia 2:
-
-Nos dividimos secciones a realizar, comenzando por hacer cada uno un diagrama de actividades para orientarnos a escribir el código de la sección que nos tocaba. Realizamos reuniones en linea y hablamos por chat casi a diario para resolver dudas y consultas que surgían. Se realizaron las documentaciones en equipo, trabajando conjuntamente.
-
-alt WhatsApp Image 2026-05-17 at 22 04 28
+Link al doc. --->
