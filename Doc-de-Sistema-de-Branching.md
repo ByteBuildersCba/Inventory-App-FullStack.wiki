@@ -5,11 +5,11 @@ En esta sección se encuentra el acceso al documento principal donde se detalla 
 * **`main` (Producción):** Es la rama limpia y exclusiva para los entregables estables oficiales. Un único encargado (Matías) consolidó los pases finales a esta rama.
 * **`developer` (Integración):** Es la rama central común. Todos los integrantes fusionamos nuestros avances directamente aquí.
 * **Ramas individuales:** Cada miembro trabajó de forma aislada en su propia rama de trabajo antes de subir las cosas a integración:
-  * `rama-matias`
-  * `rama/jeremias`
+  * `Mati`
+  * `Jere`
   * `Euge`
   * `David`
-  * `rama_facu`
+  * `Facu`
 
 ### Documento de Sistema de Branching
 Para revisar el detalle técnico de la estructura de las ramas, las asignaciones de cada integrante y el proceso de integración final en producción, podés acceder mediante el enlace editable.
