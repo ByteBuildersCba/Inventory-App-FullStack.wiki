@@ -23,4 +23,6 @@ Nos dividimos secciones a realizar, comenzando por hacer cada uno un diagrama de
 
 ----------------------------------------------------------------------------------------------------
 
+Evidencia 3:
 
+En esta etapa, el equipo se enfocó en la integración de la lógica de negocio con la interfaz, asegurando un flujo completo y coherente para el usuario final y el administrador. Realizamos sesiones de trabajo colaborativo para documentar las historias de usuario y validar que cada paso del flujo estuviera alineado con los casos de uso definidos. Coordinamos el maquetado responsive integrando el sistema de grid y componentes de Bootstrap, asegurando la consistencia visual en todas las vistas del sistema. Durante la semana, mantuvimos reuniones técnicas (casi diarias) para resolver dudas sobre la implementación de formularios y la estructura de los flujos alternativos, garantizando que el producto final cumpliera con los estándares de calidad solicitados
