@@ -23,6 +23,4 @@ Nos dividimos secciones a realizar, comenzando por hacer cada uno un diagrama de
 
 ----------------------------------------------------------------------------------------------------
 
-Se agrega archivo con correcciones realizadas a partir de devolución sobre evidencia 2.
 
-[text](url) https://docs.google.com/document/d/1YEyk6a0EAIRNorRoqLG_eW6TWiOwGse7BGAjFl47hAs/edit?usp=sharing
