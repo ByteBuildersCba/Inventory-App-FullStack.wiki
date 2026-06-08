@@ -20,3 +20,9 @@ Nos dividimos secciones a realizar, comenzando por hacer cada uno un diagrama de
 
 ![alt](url)
 <img width="1024" height="559" alt="WhatsApp Image 2026-05-17 at 22 04 28" src="https://github.com/user-attachments/assets/af4a8ffc-f9d0-4385-b243-48e96d3920d9" />
+
+----------------------------------------------------------------------------------------------------
+
+Se agrega archivo con correcciones realizadas a partir de devolución sobre evidencia 2.
+
+[text](url) https://docs.google.com/document/d/1YEyk6a0EAIRNorRoqLG_eW6TWiOwGse7BGAjFl47hAs/edit?usp=sharing
