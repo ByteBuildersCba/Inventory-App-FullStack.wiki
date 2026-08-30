@@ -35,6 +35,7 @@ Se realizan correcciones sobre las devoluciones recibidas.
 Modelado:
 - Historias de Usuario  - ok Faltan los flujos alternativos > Realizado sobre Doc Historias de Usuarios - docs Ev 3 - Historias de Usuario, pagina 4 en adelante.
 - Correcciones Evidencia 2  - ok Realizar las correcciones y presentar en la Evidencia 4 > Fueron realizadas sobre Doc Casos de Uso - correcciones realizadas... link al docs (lo adjunto igualmente aqui [[text](url)](https://docs.google.com/document/d/1YEyk6a0EAIRNorRoqLG_eW6TWiOwGse7BGAjFl47hAs/edit?usp=sharing))
+
 Programacion II:
 B. Informa plantilla o herramienta utilizada para CSS y plantillas. No lo especifica. Especificar por favor en próxima entrega. > El diseño se desarrolló de forma propia utilizando Bootstrap como herramienta principal para los estilos CSS y el maquetado responsivo, no se utilizaron plantillas o templates prediseñados para la interfaz.
 
