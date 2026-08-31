@@ -40,7 +40,9 @@ Modelado:
 Programacion II:
 B. Informa plantilla o herramienta utilizada para CSS y plantillas. No lo especifica. Especificar por favor en próxima entrega. > El diseño se desarrolló de forma propia utilizando Bootstrap como herramienta principal para los estilos CSS y el maquetado responsivo, no se utilizaron plantillas o templates prediseñados para la interfaz.
 
-Programación II (Frontend): Se creó la carpeta frontend en el repositorio del proyecto con el código fuente en Angular. Además, se configuró el archivo README.md con las instrucciones necesarias para la instalación, ejecución y descripción general de la aplicación.
+Evidencia 4:
+
+Programación II (Frontend): Se creó la carpeta frontend en el repositorio del proyecto con el código fuente en Angular. Además, se configuró el archivo README.md con las instrucciones necesarias para la instalación, ejecución y descripción general de la aplicación. Se utilizó IA (chatGPT, Gemini y Claude) para asistencia en la resolución de dudas puntuales de sintaxis, buenas prácticas en la estructura del sistema de ruteo y consultas sobre el manejo de validadores en Formularios Reactivos.
 
 Modelado y Arquitectura: Se completó e integró la documentación técnica del sistema, incorporando el Diagrama Entidad-Relación (DER) y el Modelo Relacional (MR).
 
