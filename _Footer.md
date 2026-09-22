@@ -46,6 +46,12 @@ Programación II (Frontend): Se creó la carpeta frontend en el repositorio del 
 
 Modelado y Arquitectura: Se completó e integró la documentación técnica del sistema, incorporando el Diagrama Entidad-Relación (DER) y el Modelo Relacional (MR).
 
+-----------------------------------------------------------------------------
+
+Evidencia 5:
+
+Para esta evidencia, el equipo trabajó de la siguiente manera:
+En Modelado y BPMN: el equipo revisó e iteró de forma colaborativa la versión inicial del proceso, incorporando Service Tasks, temporizadores y unificando los eventos de inicio y fin en 23 actividades. En desarrollo en Angular: se alineó el diagrama con la arquitectura del código en la rama developer, asegurando la conexión a db.json mediante HttpClient previo al merge a main. Uso de IA: se utilizó como herramienta de apoyo (Gemini y ChatGPT) para consultar sintaxis en TypeScript/Angular (formularios reactivos) y para verificar la simbología y coherencia normativa del estándar BPMN 2.0.
 
 
 
